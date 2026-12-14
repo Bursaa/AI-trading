@@ -1,5 +1,6 @@
 
 """
+
 Edit 16.11 - może działa ale na mniejszej ilości danych
 """
 
@@ -11,7 +12,7 @@ import pandas as pd
 from tensorflow import keras
 import numpy as np
 from keras import backend as K
-client = Client()
+client = Client('client_id', 'client_secret')
 
 frame = pd.read_csv("data.txt")
 frame = pd.DataFrame(frame)

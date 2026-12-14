@@ -16,7 +16,7 @@ OVERSOLD = 68
 
 """
 
-client = Client()
+client = Client('client_id', 'client_secret')
 
 
 frame = pd.DataFrame(client.get_historical_klines("BTCUSDT",'15m', '15 days ago UTC'))
